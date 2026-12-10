@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksangki.github.io/ax-system/sitemap.xml
