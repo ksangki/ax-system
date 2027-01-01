@@ -1,5 +1,8 @@
 # 디지털 워커의 시대, AI 에이전트를 조직의 성과로 만드는 체계
 
+**최신 개정 이력** · v1.6.4 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/ax-system/epub/%EB%94%94%EC%A7%80%ED%84%B8-%EC%9B%8C%EC%BB%A4%EC%9D%98-%EC%8B%9C%EB%8C%80%2C-AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A5%BC-%EC%A1%B0%EC%A7%81%EC%9D%98-%EC%84%B1%EA%B3%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%B2%B4%EA%B3%84-v1.6.4.epub)
+
+
 > 바텀업이 만든 씨앗은 저절로 수확되지 않는다. 등록에서 폐기까지, 그 씨앗을 조직의 성과로 거두는 법.
 
 조직마다 AI 과제 목록은 수백 건으로 불어나는데, 그 목록이 조직의 성과로 옮겨가지 않는다. 흔한 처방은 "이제 위에서 정해서 밀어붙이자"다. 이 책은 그 처방을 첫 장에서 꺾는다. 쓸 만한 에이전트의 압도적 다수는 현장의 자발적 제안에서 나오기 때문이다. 위에서 내려와야 하는 것은 과제 목록이 아니라 **거두는 체계**다: 기준, 자원, 제도, 그리고 폐기의 규칙.
@@ -37,6 +40,3 @@
 - 저자: 김상기 · 웹·EPUB v1.6.4 (2027-01-01. v1.6.3: 문체 2차 점검(한국어 표현 지침), 541곳 정리, 내용·수치 변경 없음. v1.6.2: 문체 점검, AI 문체 패턴 94곳 정리, 내용·수치 변경 없음. v1.6.1 정오판·v1.6.0 「만들어 보기」 예제판 기반) · 한국어 · EPUB 3 (epubcheck 검증)
 - 라이선스: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)
 - 제작: [book-writer 하네스](https://github.com/tobyilee/book-writer) v1.11.0
-
-
-v1.6.4 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/ax-system/epub/%EB%94%94%EC%A7%80%ED%84%B8-%EC%9B%8C%EC%BB%A4%EC%9D%98-%EC%8B%9C%EB%8C%80%2C-AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A5%BC-%EC%A1%B0%EC%A7%81%EC%9D%98-%EC%84%B1%EA%B3%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%B2%B4%EA%B3%84-v1.6.4.epub)

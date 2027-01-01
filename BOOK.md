@@ -1,10 +1,13 @@
 # 디지털 워커의 시대, AI 에이전트를 조직의 성과로 만드는 체계
 
+**최신 개정 이력** · v1.6.4 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/ax-system/epub/%EB%94%94%EC%A7%80%ED%84%B8-%EC%9B%8C%EC%BB%A4%EC%9D%98-%EC%8B%9C%EB%8C%80%2C-AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A5%BC-%EC%A1%B0%EC%A7%81%EC%9D%98-%EC%84%B1%EA%B3%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%B2%B4%EA%B3%84-v1.6.4.epub)
+
+
 > 바텀업이 만든 씨앗은 저절로 수확되지 않는다. 등록에서 폐기까지, 그 씨앗을 조직의 성과로 거두는 법.
 
 - **저자:** 김상기
 - **버전:** v1.6.4
-- **발행일:** 2026-11-07
+- **발행일:** 2027-01-01
 - **언어:** 한국어
 - **분량:** 서문 + 10개 장 + 부록 2편 / 본문 약 180,000자 (통권 약 218,000자)
 - **라이선스:** CC BY-NC-SA 4.0
@@ -95,6 +98,3 @@
 - 예제 코드: [github.com/ksangki/ax-system](https://github.com/ksangki/ax-system) (`examples/digital-workers`: 예제 에이전트 다섯과 등록부·실행 런타임)
 - 제작: [book-writer 하네스](https://github.com/tobyilee/book-writer) v1.11.0
 - 라이선스: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko): 저작자 표시 · 비영리 · 동일조건변경허락
-
-
-v1.6.4 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/ax-system/epub/%EB%94%94%EC%A7%80%ED%84%B8-%EC%9B%8C%EC%BB%A4%EC%9D%98-%EC%8B%9C%EB%8C%80%2C-AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A5%BC-%EC%A1%B0%EC%A7%81%EC%9D%98-%EC%84%B1%EA%B3%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%B2%B4%EA%B3%84-v1.6.4.epub)
