@@ -11,7 +11,7 @@
 ## 읽기
 
 - **웹 버전**: [ksangki.github.io/ax-system](https://ksangki.github.io/ax-system/)
-- **EPUB**: [v1.6.3 다운로드](epub/디지털-워커의-시대,-AI-에이전트를-조직의-성과로-만드는-체계-v1.6.3.epub) (이전 판: [epub/](epub/))
+- **EPUB**: [v1.6.4 다운로드](epub/디지털-워커의-시대,-AI-에이전트를-조직의-성과로-만드는-체계-v1.6.4.epub) (이전 판: [epub/](epub/))
 - **책 소개**: [BOOK.md](BOOK.md)
 - **예제 코드**: [examples/digital-workers](examples/digital-workers/): 책의 체계를 에이전트 다섯과 등록부 하나로 돌려 보는 예제 (교육용 가상 데이터)
 - **발표 자료**: [1시간 발표용 슬라이드 56장](https://ksangki.github.io/ax-system/presentation/)
@@ -34,6 +34,9 @@
 
 ## 책 정보
 
-- 저자: 김상기 · 웹·EPUB v1.6.3 (2026-11-07. v1.6.3: 문체 2차 점검(한국어 표현 지침), 541곳 정리, 내용·수치 변경 없음. v1.6.2: 문체 점검, AI 문체 패턴 94곳 정리, 내용·수치 변경 없음. v1.6.1 정오판·v1.6.0 「만들어 보기」 예제판 기반) · 한국어 · EPUB 3 (epubcheck 검증)
+- 저자: 김상기 · 웹·EPUB v1.6.4 (2027-01-01. v1.6.3: 문체 2차 점검(한국어 표현 지침), 541곳 정리, 내용·수치 변경 없음. v1.6.2: 문체 점검, AI 문체 패턴 94곳 정리, 내용·수치 변경 없음. v1.6.1 정오판·v1.6.0 「만들어 보기」 예제판 기반) · 한국어 · EPUB 3 (epubcheck 검증)
 - 라이선스: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)
 - 제작: [book-writer 하네스](https://github.com/tobyilee/book-writer) v1.11.0
+
+
+v1.6.4 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/ax-system/epub/%EB%94%94%EC%A7%80%ED%84%B8-%EC%9B%8C%EC%BB%A4%EC%9D%98-%EC%8B%9C%EB%8C%80%2C-AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A5%BC-%EC%A1%B0%EC%A7%81%EC%9D%98-%EC%84%B1%EA%B3%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%B2%B4%EA%B3%84-v1.6.4.epub)
